@@ -10,6 +10,15 @@ A bilingual (Persian / English) quiz application built with **Next.js 16** and t
 - **Progressive Web App** - web app manifest per language, installable with a custom install button, an offline fallback page in both languages, and an in-app "new version available" prompt.
 - **Dark and light theme** with a toggle that follows the system preference.
 - **Accessible, responsive UI** styled with Tailwind CSS 4.
+
+- 
+## Demo
+
+Watch Quiz App in action:
+
+![Quiz App Demo](screenshots/demo.gif)
+
+
 ## Screenshots
 
 Here is a preview of Quiz App's interface and main features.
